@@ -42,34 +42,32 @@ Bei der Zeitnahme wird in der Regel die aktuelle Uhrzeit verwendet. Es ist aber 
 
 Folgende Dateitypen werden unterstützt:
 
-* TriaZeit: 
-Das Zusatzprogramm TriaZeit wurde bereits weiter oben beschrieben. Dieser Dateityp ist sowohl im Startnummer- als auch im RFID-Modus verfügbar.
+* **TriaZeit**: 
+Das Zusatzprogramm TriaZeit wurde bereits weiter oben beschrieben. Dieser Dateityp ist sowohl im Startnummer- als auch im RFID-Modus verfügbar. TriaZeit liefert die Daten in einer einfachen Textdatei, die an der Erweiterung .trz erkennbar ist und die auch mit einem üblichen Textbearbeitungs- oder Tabellenkalkulationsprogramm wie Microsoft Word oder Microsoft Excel erzeugt und bearbeitet werden kann. Jede Zeile enthält entweder eine 4-stellige Startnummer oder einen variabel definierbaren RFID-Code und eine Uhrzeit in der Form "hh:mm:ss", "hh:mm:ss.d" oder "hh:mm:ss.dd" entsprechend dem eingestellten Zeitformat, mit einem Tabstopp als Trennzeichen. Die Reihenfolge der Einträge in der Datei spielt beim Einlesen keine Rolle.
 
-TriaZeit liefert die Daten in einer einfachen Textdatei, die an der Erweiterung .trz erkennbar ist und die auch mit einem üblichen Textbearbeitungs- oder Tabellenkalkulationsprogramm wie Microsoft Word oder Microsoft Excel erzeugt und bearbeitet werden kann. Jede Zeile enthält entweder eine 4-stellige Startnummer oder einen variabel definierbaren RFID-Code und eine Uhrzeit in der Form "hh:mm:ss", "hh:mm:ss.d" oder "hh:mm:ss.dd" entsprechend dem eingestellten Zeitformat, mit einem Tabstopp als Trennzeichen. Die Reihenfolge der Einträge in der Datei spielt beim Einlesen keine Rolle.
-
-* TRIA_P: 
+* **TRIA_P**: 
 Dieses Freeware Programm von Karl Meyer dient zur Zeiterfassung mit einem PALM-PDA. Das Datenformat ist identisch mit den Dateien, die mit TriaZeit erzeugt werden, aber nur im Startnummer-Modus verfügbar.
 Das Programm und nähere Infos gibt es auf www.meyer-velen.de.
 
-* TC Backnang: 
+* **TC Backnang**: 
 Das auf Transpondern basierende elektronische Zeiterfassungs-System des Triathlon Clubs Backnang liefert pro Abschnitt eine dBase-Datei (.dbf) mit auf Hundertstelsekunden genau gemessenen Uhrzeiten. Die Einträge sind nach der Uhrzeit sortiert. Dieser Dateityp ist nur im Startnummer-Modus verfügbar. Nähere Infos zum Zeiterfassungssystem gibt es auf www.triaclubbacknang.de.
 
-* ZERF: 
+* **ZERF**: 
 Mit dem audio- und videobasierten Zeiterfassungsprogramm ZERF von Gerd Hansen werden die Zieleinläufe mit Web-Cam und Mikrofon am PC aufgezeichnet und die Uhrzeiten per Knopfdruck gespeichert. Die Startnummern können von Hand eingegeben und einem Bild zugeordnet werden. Die Ergebnisse werden in einer Textdatei mit der Erweiterung .zrf zum Einlesen in Tria bereitgestellt. Das Dateiformat entspricht dem TriaZeit-Format mit einem zusätzlichen Textstring als Link zum Ziel-Foto. Dieser Link wird in Tria im Kommentar-Datenfeld des Teilnehmers gespeichert. Dieser Dateityp ist nur im Startnummer-Modus verfügbar. Nähere Infos zum Zeiterfassungssystem gibt es auf www.zerf-sport.de.
 
-* GiS: 
+* **GiS**: 
 Mit dem Transpondersystem der Firma GiS (Gesellschaft für Informatik und Steuerungstechnik mbH) können die erfassten Daten in eine Textdatei mit der Erweiterung .gtz gespeichert werden. Die Uhrzeiten werden in Hundertstelsekunden angegeben. Dieser Dateityp ist nur im Startnummer-Modus verfügbar. Nähere Infos zum Zeiterfassungssystem gibt es auf www.gis-net.de.
 
-* Sportronic: 
+* **Sportronic**: 
 Für das Transpondersystem der Firma Sportronic gilt das Gleiche wie vorher beschrieben, nur wird hier ein anderes Dateiformat und .txt als Dateierweiterung verwendet. Dieser Dateityp ist nur im Startnummer-Modus verfügbar. Nähere Infos zum Zeiterfassungssystem gibt es auf www.sportronic-gbr.de.
 
-* DAG-System: 
+* **DAG-System**: 
 Das gilt ebenfalls für das Transpondersystem der Firma DAG-System. Hier wird .dag als Dateierweiterung verwendet. Dieser Dateityp ist nur im Startnummer-Modus verfügbar. Nähere Infos zum Zeiterfassungssystem gibt es auf www.dag-system.com.
 
-* Mandigo:
+* **Mandigo**:
 Das gilt ebenfalls für das Transpondersystem der Firma Mandigo. Hier wird .txt als Dateierweiterung verwendet. Dieser Dateityp ist nur im Startnummer-Modus verfügbar. Nähere Infos zum Zeiterfassungssystem gibt es auf www.mandigo.de.
 
-* Sonstige: 
+* **Sonstige**: 
 Sowohl im Startnummer- als auch im RFID-Modus kann das Format für eine beliebige Text- oder CSV-Datei im Dialog variabel definiert werden.
 
 
