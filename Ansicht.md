@@ -5,16 +5,21 @@ Der Menüpunkt "Ansicht" und das gleichnamige Auswahlfeld in der Ansichtsleiste 
 * Anmeldung - Einzel
 * Anmeldung - Verein
 
+
 * Startliste - Teilnehmer
 * Startliste - Mannschaften
 
+
 * Ergebnisliste - Teilnehmer
+
 
 * Mannschaftswertung - Detailliert
 * Mannschaftswertung - Kompakt
 
+
 * Serienwertung - Teilnehmer (nur für Serieneranstaltungen)
 * Serienwertung - Mannschaften (nur für Serienveranstaltungen)
+
 
 * Kontrollliste - Uhrzeiten
 * Kontrollliste - Runden
