@@ -2,19 +2,19 @@
 
 [Installation](https://github.com/lessi2306/tria/wiki/Installation)
 
-[Veranstaltung]
+[Veranstaltung](https://github.com/lessi2306/tria/wiki/Veranstaltung)
 
-[Wettkämpfe]
+[Wettkämpfe](https://github.com/lessi2306/tria/wiki/Wettkaempfe)
 
-[Serienwertung]
+[Serienwertung](https://github.com/lessi2306/tria/wiki/Serienwertung)
 
-[Wertungsklassen]
+[Wertungsklassen](https://github.com/lessi2306/tria/wiki/Wertungsklassen)
 
-[Startgruppen]
+[Startgruppen](https://github.com/lessi2306/tria/wiki/Startgruppen)
 
-[Teilnehmer]
+[Teilnehmer](https://github.com/lessi2306/tria/wiki/Teilnehmer)
 
-[Teilnehmer einteilen]
+[Teilnehmer einteilen](https://github.com/lessi2306/tria/wiki/Teilnehmer-einteilen)
 
-[Einteilung löschen]
+[Einteilung löschen](https://github.com/lessi2306/tria/wiki/Einteilung-loeschen)
 
