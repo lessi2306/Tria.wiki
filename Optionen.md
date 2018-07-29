@@ -5,7 +5,7 @@ In dem Bild sind die Default-Einstellungen abgebildet. Nach einer Änderung, kö
 
 ![](https://www.selten.de/tri/img/opt1.gif)
 
-Beim Programmstart kann automatisch überprüft werden, ob eine neuere Programmversion im Internet (www.selten.de) verfügbar ist. Diese Prüfung wird höchstens einmal am Tag durchgeführt.
+Beim Programmstart kann automatisch überprüft werden, ob eine neuere Programmversion im Internet verfügbar ist. Diese Prüfung wird höchstens einmal am Tag durchgeführt.
 
 Wenn die zweite Option nicht ausgewählt wird, wird beim Programmstart grundsätzlich eine neue leere Datei erstellt.
 
