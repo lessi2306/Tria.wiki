@@ -8,34 +8,55 @@ Je nach Ansicht stehen verschiedene Ausgabeoptionen zur Verfügung:
     - Seriendruck Teilnehmer-Urkunden,
     - Seriendruck Teilnehmer-Etiketten
 
-  •  Anmeldung - Verein:	Export (Excel- und Textdatei),
-Einzeldruck Teilnehmer-Urkunden,
-Seriendruck Teilnehmer-Urkunden,
-Seriendruck Vereinsmelder-Etiketten
-  •  Startliste - Teilnehmer:	Druck und Export (PDF-, HTML-, Excel- und Textdatei),
-Einzeldruck Teilnehmer-Urkunden,
-Seriendruck Teilnehmer-Urkunden
-  •  Startliste - Mannschaften:	Druck und Export (PDF-, HTML-, Excel- und Textdatei),
-Einzeldruck Mannschafts-Urkunden,
-Seriendruck Mannschafts-Urkunden
-  •  Ergebnisliste - Teilnehmer:	Druck und Export (PDF-, HTML-, Excel- und Textdatei),
-Einzeldruck Teilnehmer-Urkunden,
-Seriendruck Teilnehmer-Urkunden
-  •  Mannschaftswertung - Detailliert:	Druck und Export (PDF-, HTML-, Excel- und Textdatei),
-Einzeldruck Mannschafts-Urkunden,
-Seriendruck Mannschafts-Urkunden
-  •  Mannschaftswertung - Kompakt:	Druck und Export (PDF-, HTML-, Excel- und Textdatei),
-Einzeldruck Mannschafts-Urkunden,
-Seriendruck Mannschafts-Urkunden
-  •  Serienwertung - Teilnehmer:	Druck und Export (PDF-, HTML-, Excel- und Textdatei),
-Einzeldruck Teilnehmer-Urkunden,
-Seriendruck Teilnehmer-Urkunden
-  •  Serienwertung - Mannschaften:	Druck und Export (PDF-, HTML-, Excel- und Textdatei),
-Einzeldruck Mannschafts-Urkunden,
-Seriendruck Mannschafts-Urkunden
-  •  Kontrollliste - Uhrzeiten:	Druck und Export (Excel- und Textdatei)
-  •  Kontrollliste - Runden:	Druck und Export (Excel- und Textdatei)
-  •  Checkliste - Bahnen:	Druck und Export (PDF-Datei)
+* Anmeldung - Verein:	
+    - Export (Excel- und Textdatei),
+    - Einzeldruck Teilnehmer-Urkunden,
+    - Seriendruck Teilnehmer-Urkunden,
+    - Seriendruck Vereinsmelder-Etiketten
+
+* Startliste - Teilnehmer:	
+    - Druck und Export (PDF-, HTML-, Excel- und Textdatei),
+    - Einzeldruck Teilnehmer-Urkunden,
+    - Seriendruck Teilnehmer-Urkunden
+
+* Startliste - Mannschaften:	
+    - Druck und Export (PDF-, HTML-, Excel- und Textdatei),
+    - Einzeldruck Mannschafts-Urkunden,
+    - Seriendruck Mannschafts-Urkunden
+
+* Ergebnisliste - Teilnehmer:	
+    - Druck und Export (PDF-, HTML-, Excel- und Textdatei),
+    - Einzeldruck Teilnehmer-Urkunden,
+    - Seriendruck Teilnehmer-Urkunden
+
+* Mannschaftswertung - Detailliert:	
+    - Druck und Export (PDF-, HTML-, Excel- und Textdatei),
+    - Einzeldruck Mannschafts-Urkunden,
+    - Seriendruck Mannschafts-Urkunden
+
+* Mannschaftswertung - Kompakt:	
+    - Druck und Export (PDF-, HTML-, Excel- und Textdatei),
+    - Einzeldruck Mannschafts-Urkunden,
+    - Seriendruck Mannschafts-Urkunden
+
+* Serienwertung - Teilnehmer:	
+    - Druck und Export (PDF-, HTML-, Excel- und Textdatei),
+    - Einzeldruck Teilnehmer-Urkunden,
+    - Seriendruck Teilnehmer-Urkunden
+
+* Serienwertung - Mannschaften:	
+    - Druck und Export (PDF-, HTML-, Excel- und Textdatei),
+    - Einzeldruck Mannschafts-Urkunden,
+    - Seriendruck Mannschafts-Urkunden
+
+* Kontrollliste - Uhrzeiten:	
+    - Druck und Export (Excel- und Textdatei)
+
+* Kontrollliste - Runden:	
+    - Druck und Export (Excel- und Textdatei)
+
+* Checkliste - Bahnen:	
+    - Druck und Export (PDF-Datei)
 
 Diese Funktionen können über den Menüpunkt "Ausgabe", sowie über die entsprechenden Symbole auf der Symbolleiste aufgerufen werden.
 
