@@ -4,7 +4,7 @@
 
 [Veranstaltung](https://github.com/lessi2306/tria/wiki/Veranstaltung)
 
-[Wettkämpfe](https://github.com/lessi2306/tria/wiki/Wettkaempfe)
+[Wettkämpfe](https://github.com/lessi2306/tria/wiki/Wettkämpfe)
 
 [Serienwertung](https://github.com/lessi2306/tria/wiki/Serienwertung)
 
