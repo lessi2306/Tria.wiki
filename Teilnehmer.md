@@ -20,7 +20,7 @@ Anmeldung
 Das nächste Bild zeigt einen noch nicht ausgefüllten Anmelde-Dialog, und zwar eine Einzel-Anmeldung.
 Bei einer Vereins-Anmeldung (in der Ansicht "Anmeldung-Verein") werden die Daten des markierten Vereinsmelders als Vorgabe in den Feldern Vereinsmeldung" und "Verein/Ort" eingetragen. Letztere Eintragung kann jedoch für die einzelnen Teilnehmer beliebig geändert werden.
 
-https://www.selten.de/tri/img/anm.gif
+![](https://www.selten.de/tri/img/anm.gif)
 
 Der Teilnehmer-Dialog besteht aus einem immer sichtbaren Bereich für die allgemeinen Teilnehmerdaten und verschiedenen Registerkarten für weitere Daten, die einzeln ausgewählt werden können. Dieser Screenshot zeigt nur die Registerkarten "Anmeldung", "Optionen" und "Einteilung". Die übrigen Registerkarten werden erst sichtbar, nachdem der Teilnehmer mit einer Startnummer eingeteilt wurde.
 
