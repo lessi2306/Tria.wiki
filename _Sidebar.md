@@ -1,6 +1,6 @@
-[Home]
+[Home](https://github.com/lessi2306/tria/wiki)
 
-[Installation]
+[Installation](https://github.com/lessi2306/tria/wiki/Installation)
 
 [Veranstaltung]
 
