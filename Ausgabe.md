@@ -68,7 +68,7 @@ Diese Funktionen stehen in den Ansichten "Anmeldung – Einzel" und "Anmeldung �
 
 Im nachfolgend abgebildeten Dialog können die verschiedenen Druckoptionen eingestellt werden.
 
-![](https://www.selten.de/tri/img/druck.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/druck.gif)
 
 Im Feld "Drucker" kann der von Tria benutzte Drucker aus einer Liste mit den unter Windows installierten Druckern ausgewählt werden. Mit dem Schalter "Einstellungen" können dessen Eigenschaften in einem weiteren Dialog eingestellt werden.
 Zusätzlich können die Anzahl Kopien und der Druckbereich für den Ausdruck definiert werden.
@@ -87,7 +87,7 @@ In den Ansichten "Anmeldung – Einzel" und "Anmeldung – Verein" werden alle g
 
 Ähnlich wie bei der Druckausgabe können die Optionen für die Ausgabe für alle Dateiformate mit dem folgenden Dialog eingestellt werden.
 
-![](https://www.selten.de/tri/img/exp.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/exp.gif)
 
 Diese Exportdateien entsprechen inhaltlich den dargestellten Listen, ausgenommen den Teilnehmerlisten wo der Kommentar als zusätzliches Datenfeld vorhanden ist und den exportierten Meldedateien, die alle Meldedaten beinhalten, wie sie auch über Excel- oder Textdateien importiert werden können.
 
@@ -105,7 +105,7 @@ Auf dieser Weise können nicht nur einzelne Urkunden erstellt werden, sondern au
 
 Der nachfolgende Screenshot zeigt den Dialog für eine einzelne Teilnehmer-Urkunde.
 
-![](https://www.selten.de/tri/img/wordurk1.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/wordurk1.gif)
 
 In diesem Beispiel ist kein Hauptdokument eingetragen, sondern die Option "neues Urkunde-Hauptdokument erstellen". Dies ist die Voreinstellung, solange noch kein Hauptdokument erstellt wurde, sonst wird immer das zuletzt benutzte Dokument voreingestellt.
 Bei dieser Einstellung wird eine einfache Beispiel-Urkunde erstellt und anschließend in Word geöffnet. Der Text kann anschließend in Word beliebig bearbeitet werden und auf der Registerkarte Sendungen können weitere Seriendruckfelder eingefügt und das Ergebnis unter Vorschau angesehen werden.
@@ -116,7 +116,7 @@ Im nächsten Screenshot ist ein vorher erstelltes Hauptdokument gewählt und die
 
 Im nächsten Screenshot ist ein vorher erstelltes Hauptdokument gewählt und die Urkunde kann jetzt sofort gedruckt werden, in diesem Beispiel für eine Mannschaft. Auch hier kann die Urkunde in Word geöffnet und bearbeitet werden, was in der Regel aber nicht notwendig ist.
 
-![](https://www.selten.de/tri/img/wordurk2.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/wordurk2.gif)
 
 Beide Screenshots zeigen die wesentlichen Teilnehmer- bzw. Mannschaftsdaten. Der Urkunde-Dialog ist für Teilnehmer und Mannschaften identisch, lediglich die Startnummer ist bei Mannschaften nicht vorhanden.
 Als Klasse stehen alle für den markierten Teilnehmer bzw. Mannschaft definierten Wertungsklassen zur Auswahl. Die angezeigte Platzierung wird automatisch angepasst. Voreingestellt wird entweder die in der Ansichtsleiste eingestellte oder die zuletzt benutzte Klasse.
@@ -132,13 +132,13 @@ Zusätzlich kann die Anzahl Kopien hier eingestellt werden.
 
 Im nachfolgenden Dialog können die Optionen für den Seriendruck von Urkunden eingestellt werden. Je nach Einstellung wird entweder eine Urkundenliste mit Hilfe der Seriendruckfunktion von MS Word, wie im Letzten Kapitel beschrieben, oder eine Textdatei als Quelldatei für den Seriendruck mit einem beliebigen Textverarbeitungsprogramm erstellt.
 
-![](https://www.selten.de/tri/img/serdrurk.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/serdrurk.gif)
 
 In der Liste können Teilnehmer- oder Mannschaftsurkunden für verschiedene Wettkämpfe und Wertungsklassen und für einen frei definierbaren Platzierungsbereich aufgenommen werden.
 
 Beim Urkundendruck mit Word wird anschließend der nachfolgende Dialog aufgerufen. Dieser ist dem im vorigen Kapitel Beschriebenen ähnlich, mit den gleichen Optionen für Drucken oder Bearbeitung in Word.
 
-![](https://www.selten.de/tri/img/wordurk3.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/wordurk3.gif)
 
 Statt Teilnehmer- oder Mannschaftsdaten wird hier die Gesamtzahl der zu druckenden Urkunden angegeben.
 
