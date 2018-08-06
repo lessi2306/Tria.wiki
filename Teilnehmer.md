@@ -12,7 +12,7 @@ Wie in den folgenden Bildern zu erkennen, unterscheiden sich beide Dialoge nur d
 
 Eine Vereinsmeldung ist sinnvoll, wenn mehrere Teilnehmer durch eine Person oder einen Verein gesammelt angemeldet werden. In der Ansicht "Anmeldung-Verein" wird dazu oberhalb der Teilnehmerliste ein zusätzlicher Dialog eingeblendet, in dem die Daten dieser Person eingetragen werden können. Das untere Beispiel zeigt diesen Dialog mit leeren Datenfeldern zur Eingabe eines neuen Vereinsmelders. Nur die Felder "Name" und "Vorname" sind Pflichtfelder.
 
-![](https://www.selten.de/tri/img/smld.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/smld.gif)
 
 Die Teilnehmerliste zeigt in dieser Ansicht nur die von dem markierten Vereinsmelder gemeldeten Teilnehmer.
 Anmeldung
@@ -20,7 +20,7 @@ Anmeldung
 Das nächste Bild zeigt einen noch nicht ausgefüllten Anmelde-Dialog, und zwar eine Einzel-Anmeldung.
 Bei einer Vereins-Anmeldung (in der Ansicht "Anmeldung-Verein") werden die Daten des markierten Vereinsmelders als Vorgabe in den Feldern Vereinsmeldung" und "Verein/Ort" eingetragen. Letztere Eintragung kann jedoch für die einzelnen Teilnehmer beliebig geändert werden.
 
-![](https://www.selten.de/tri/img/anm.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/anm.gif)
 
 Der Teilnehmer-Dialog besteht aus einem immer sichtbaren Bereich für die allgemeinen Teilnehmerdaten und verschiedenen Registerkarten für weitere Daten, die einzeln ausgewählt werden können. Dieser Screenshot zeigt nur die Registerkarten "Anmeldung", "Optionen" und "Einteilung". Die übrigen Registerkarten werden erst sichtbar, nachdem der Teilnehmer mit einer Startnummer eingeteilt wurde.
 
@@ -54,7 +54,7 @@ Bei einer Serienveranstaltung gelten die Einstellungen im allgemeinen Bereich au
 
 Das nächste Bild zeigt die zweite Registerkarte des Anmelde-Dialogs.
 
-![](https://www.selten.de/tri/img/anm2.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/anm2.gif)
 
 Im Bereich **"Wertungen"** können folgende Einstellungen vorgenommen werden:
 
@@ -83,7 +83,7 @@ In dem unten gezeigten Beispiel ist eine Einfach-Staffel mit drei Abschnitte def
 
 In den Start- und Ergebnislisten für Teilnehmer werden die Namen aller Staffel- bzw. Teamteilnehmer angezeigt. Auch für Urkunden sind entsprechende Felder vorhanden.
 
-![](https://www.selten.de/tri/img/bearb0.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/bearb0.gif)
 
 ### Hinweis:
 Die optionale Einträge in den Feldern Geschlecht und Jahrgang gelten für alle Staffelteilnehmer. Als Geschlecht kann "Mixed" eingetragen werden für eine entsprechende Wertung, getrennt von Männer- oder Frauenwertung.
@@ -100,7 +100,7 @@ Mit der Vergabe einer **Startnummer** wird die Einteilung abgeschlossen. In der 
 
 Nur wenn ein Teilnehmer vollständig eingeteilt ist, wie in dem hier gezeigten Beispiel, werden die weiteren Registerkarten sichtbar.
 
-![](https://www.selten.de/tri/img/bearb1.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/bearb1.gif)
 
 ## Zusatzangaben
 
@@ -116,19 +116,19 @@ Für Stundenrennen kann eine Reststrecke in Metern definiert werden. In Kombinat
 
 Für den übrigen Wertungsarten ist dieses Feld (wie in diesem Beispiel) gesperrt.
 
-![](https://www.selten.de/tri/img/bearb2.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/bearb2.gif)
 
 ## Zeitnahme
 
 Die Registerkarten Zeitnahme 1-4 und Zeitnahme 5-8 (nur wenn mehr als 4 Abschnitte für den Wettkampf definiert wurden) zeigen alle für die Auswertung relevanten Zeiten eines Teilnehmers. Die Zeiten werden entsprechend der eingestellten Option (siehe Optionen) in Sekunden, Zehntelsekunden oder Hundertstelsekunden dargestellt.
 
-![](https://www.selten.de/tri/img/bearb3.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/bearb3.gif)
 
 Die zweite Zeile zeigt die eingelesenen Uhrzeiten für alle für den Wettkampf definierten Abschnitte (siehe Zeitnahme). Wenn mehrere Runden für den Abschnitt definiert sind, wird die letzte gestoppte Zeit angezeigt. Die Anzahl der gestoppten Rundenzeiten wird in Zeile drei angegeben.
 
 Die übrigen Rundenzeiten können durch einen Klick auf der benachbarten Schaltfläche in einem zusätzlichen Fenster angezeigt werden, wie im nächsten Bild für den dritten Abschnitt dargestellt.
 
-![](https://www.selten.de/tri/img/bearb3a.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/bearb3a.gif)
 
 Alle gestoppten Uhrzeiten können hier auch eingetragen und modifiziert werden, diese Möglichkeit ist aber nur für Ausnahmefälle vorgesehen. Es ist jede Uhrzeit erlaubt, auch 00:00:00 ist eine gültige Uhrzeit. Eine nicht erfasste Zeit wird durch ein leeres Feld gekennzeichnet. Dies kann manuell durch Löschen der Uhrzeit mit der Entf-Taste oder Leertaste erreicht werden.
 
@@ -148,14 +148,14 @@ In diesem Beispiel wird die Wertung einer Cup-Veranstaltung im Veranstaltungsort
 
 Für jede der vier Wertungsklassen werden sowohl die Gesamtplatzierung als auch die Platzierungen pro Wettkampfabschnitt angezeigt. In diesem Beispiel wurden nur drei der acht möglichen Abschnitte für den Wettkampf definiert: "Swim", "Bike", "Run".
 
-![](https://www.selten.de/tri/img/bearb4.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/bearb4.gif)
 
 ## Sonderwertung
 
 Ähnlich wie im vorigen Abschnitt zeigt diese Registerkarte alle für die Sonderwertung errechneten Platzierungen.
 Diese Registerkarte ist nur sichtbar, wenn für den Wettkampf eine Sonderwertung definiert wurde.
 
-![](https://www.selten.de/tri/img/bearb5.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/bearb5.gif)
 
 ## Serienwertung
 
@@ -163,4 +163,4 @@ Im Bereich "Gesamt-Serienwertung" zeigt diese Registerkarte bei Serienveranstalt
 
 Die Tages-Serienwertung pro Veranstaltungsort ist der Basis für die Gesamt-Serienwertung. Sie kann sich von der normalen Tageswertung unterscheiden, weil hierbei nur Teilnehmer berücksichtigt werden, für die die Option Serienwertung definiert wurde.
 
-![](https://www.selten.de/tri/img/bearb6.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/bearb6.gif)
