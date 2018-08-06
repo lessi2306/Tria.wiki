@@ -10,13 +10,13 @@ Auf der Registerkarte "Allgemein" wird für jeden Wettkampf ein Wettkampfname de
 
 Auch das hier eingetragene Wettkampfdatum erscheint in den Listen-Überschriften. Zusätzlich wird aus diesem Datum und dem eingegebenen Geburtsjahr das Alter und die Klasseneinteilung der Teilnehmer ermittelt.
 
-![](https://www.selten.de/tri/img/wettk1.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/wettk1.gif)
 
 ## Wertung
 
 Im diesem Bereich können verschiedene Optionen für die Wertung von Teilnehmern und Mannschaften gewählt werden. Weitere Einzelheiten dazu werden auf den Registerkarten Teilnehmer und Mannschaften definiert.
 
-![](https://www.selten.de/tri/img/wettk2.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/wettk2.gif)
 
 ### Standardwertung
 
@@ -70,7 +70,7 @@ Die Wertung erfolgt grundsätzlich über alle Teilnehmer. Zusätzlich wird auch 
 
 Auf dieser registerkarte kann die Anzahl der Wettkampfabschnitte für jeden Wettkampf individuell eingestellt werden. Möglich sind 1 bis 8 Abschnitte, nur Runden- und Stundenrennen und Einfach-Teamwettkämpfe sind begrenzt auf 1 Abschnitt.
 
-![](https://www.selten.de/tri/img/wettk3.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/wettk3.gif)
 
  Für jeden Abschnitt kann ein beliebiger Name für die Art der Wettkampfdisziplin angegeben werden.
 Beim Einzelwettkampf wird zusätzlich zur Gesamtwertung für jeden Abschnitt eine eigene Teilnehmerwertung durchgeführt. Diese wird auch in den Ergebnislisten dargestellt (nur wenn mindestens zwei Abschnitte definiert sind). Der hier definierte Abschnittsname wird dabei als Spaltenüberschrift eingesetzt. Für die Gesamtwertung sind nur die Zeiten des letzten Abschnitts erforderlich.
@@ -85,7 +85,7 @@ In der Ansicht "Kontrollliste-Runden" können die Teilnehmer für jeden Wettkamp
 
 ## Teilnehmer
 
-![](https://www.selten.de/tri/img/wettk4.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img//wettk4.gif)
 
 Auf dieser Registerkarte kann für jeden Wettkampf zusätzlich eine Sonderwertung für Teilnehmer definiert werden. Hierbei werden nur Teilnehmer berücksichtigt, die im Teilnehmerdialog-Optionen gesondert für diese Wertung angemeldet werden.
 Damit kann parallel zur normalen Wettkampfwertung z.B. eine Stadt- oder Kreismeisterschaft ausgewertet werden. Eine gesonderte Mannschaftswertung findet nicht statt.
@@ -99,7 +99,7 @@ Zusätzlich kann der in den Ergebnislisten eingetragene Text bei disqualifiziert
 
 ## Mannschaften
 
-![](https://www.selten.de/tri/img/wettk5a.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/wettk5a.gif)
 
 Für die Mannschaftswertung gibt es mehrere Optionen. Wenn keine Mannschaftswertung gewünscht wird, kann das im Bereich **"Mannschaftszahl"** so eingestellt werden. Damit wird bei der Auswertung etwas Rechenzeit gespart.
 
@@ -119,7 +119,7 @@ Ein zusätzlicher Modus ist für Veranstaltungen im Rahmen der DTU-Triathlon-Sch
 Die Mannschaftsgröße ist unbegrenzt.
 Die Schultour ist nur als einzelner Veranstaltung (keine Serienwertung) möglich und nur die Standard Wettkampfwertung (Abschnitt Wertung) ist vorgesehen.
 
-![](https://www.selten.de/tri/img/wettk5b.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/wettk5b.gif)
 
 Bei den Wertungsmodi Zeitaddition und Platzaddition kann im Bereich **"Mannschaftsgröße"** die Anzahl der für eine Mannschaft gewerteten Teilnehmer für die verschiedenen Wertungsklassen definiert werden. Erlaubt sind Werte von 2 bis 16 Teilnehmer. Für die Altersklassenwertung gelten die für Männer bzw. Frauen definierten Größen.
 Die Mannschaftsteilnehmer werden den Klassen automatisch zugeordnet. Für die Aufnahme in einer Mixed Mannschaft muss die entsprechende Option für den Teilnehmer gesetzt werden. Dieser wird dann bei der Männer- und Frauenmannschaften nicht berücksichtigt.
@@ -132,7 +132,7 @@ Im Gegensatz zur Mannschaftszahl können Wertungsmodus und Mannschaftsgröße be
 
 ## Schwimmbad
 
-![](https://www.selten.de/tri/img/wettk6.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/wettk6.gif)
 
 Teilnehmer können optional in Bahnen eingeteilt werden, wenn z.B. das Schwimmen in einem Schwimmbad stattfindet. Hier gibt es die Möglichkeit, die **Anzahl Startbahnen** zu definieren, die zur Verfügung stehen. Maximal können 16 Startbahnen definiert werden.
 Jedem Teilnehmer muss dann auch einer spezifischen Startbahn zugeordnet werden, sonst erfolgt keine Wertung. Dieser Startbahn wird in einer zusätzlichen Spalte auf den Startlisten dargestellt.
