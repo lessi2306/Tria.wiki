@@ -14,7 +14,7 @@ Zeiten Einlesen
 
 Mit dem nachfolgend dargestellten Dialog können die Daten aus der im Feld "Dateiname" eingetragenen Zeiterfassungsdatei eingelesen werden. Die Reihenfolge der Einträge in der Datei ist dabei beliebig.
 
-![](https://www.selten.de/tri/img/zeit1.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/zeit1.gif)
 
 Der Dateityp wird vorgegeben. Neben TriaZeit können die Dateien verschiedener Transpondersysteme gewählt werden. Bei diesen Typen ist das Dateiformat fest vorgegeben. Zusätzlich gibt es unter "Sonstige" die Möglichkeit das Format für eine beliebige Text- oder CSV-Datei im Bereich "Dateiformat" flexibel zu definieren.
 Dabei kann u.a. angegeben werden, in welchen Spalten sich Startnummer (oder RFID-Code im RFID-Modus) und Zeit befinden. Startnummern werden mit bis zu 4 Ziffern und RFID-Codes bis zu einer maximalen Zeichenlänge von 24 eingelesen.
@@ -75,7 +75,7 @@ Wie vorher beschrieben, werden die Zeiterfassungsdaten werden beim Einlesen in T
 
 Im Anschluss an dem Einlese-Vorgang wird ein Report eingeblendet, in dem die übernommene und nicht übernommene Einträge aufgelistet werden. Ein Beispiel ist unten dargestellt.
 
-![](https://www.selten.de/tri/img/zeit2.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/zeit2.gif)
 
 Diese Daten können auf Wunsch als Textdatei gespeichert werden.
 
@@ -87,7 +87,7 @@ Diese Funktion kann mit einem ähnlichen Dialog wie vorher beschrieben gestartet
 
 Es kann also eine beliebige Ergebnisliste auf dem Bildschirm dargestellt und laufend aktualisiert werden. Dies ermöglicht es z.B. dem Sprecher zeitnahe über die Wettkampfergebnisse zu berichten.
 
-![](https://www.selten.de/tri/img/zeit3.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/zeit3.gif)
 
 Wenn bei der Zeitnahme während des Wettkampfes z.B. mit TriaZeit Korrekturen von bereits eingelesenen Daten vorgenommen werden, dann werden diese in Tria nur angezeigt, wenn beim Einlesen die vorher eingelesenen Zeiten nicht beibehalten, sondern überschrieben werden.
 
@@ -101,4 +101,4 @@ Es besteht die Möglichkeit, bereits eingelesene Zeiten pro Wettkampf oder für 
 
 Diese Funktion ist dafür vorgesehen, etwaige Fehler beim Einlesen (z.B. Auswahl eines falschen Abschnitts) leicht korrigieren zu können.
 
-![](https://www.selten.de/tri/img/zeit4.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/zeit4.gif)
