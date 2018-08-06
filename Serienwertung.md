@@ -3,7 +3,7 @@ Bei einer Serienveranstaltung können nach Eingabe der Wettkampfdaten die versch
 Bei der Teilnehmer-Serienwertung werden Staffel- und Teamwettkämpfe grundsätzlich nicht berücksichtigt und Stundenrennen nur bei einer Serienwertung nach Punkten.
 Bei der Mannschafts-Serienwertung durch Zeitaddition werden Veranstaltungsorte nur berücksichtigt, wenn dort auch die Mannschafts-Tageswertung durch Zeitaddition erfolgt. Sonst werden grundsätzlich alle Orte berücksichtigt, wenn dort eine Mannschaftswertung definiert wurde.
 
-![](https://www.selten.de/tri/img/serwrtg.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/serwrtg.gif)
 
 Für Serienveranstaltungen müssen nicht alle Tagesergebnisse bei der Serienwertung berücksichtigt werden. Im Bereich **"Wertung"** kann eine beliebige Anzahl von **Streichergebnissen** definiert werden (die aber naturgemäß kleiner als die Zahl der Veranstaltungsorte sein muss). Es werden dann grundsätzlich die schlechtesten Tagesergebnisse bei der Serienwertung nicht berücksichtigt.
 
