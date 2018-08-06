@@ -2,4 +2,4 @@
 
 Die Einstellungsmöglichkeiten in diesem Dialog sind ähnlich. Gelöscht wird die Einteilung nur für Teilnehmer aus dem gewählten Wettkampf und nur die angegebenen Startgruppe(n), Startbahne(n) und Startnummer(n).
 
-![](https://www.selten.de/tri/img/eintloesch.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/eintloesch.gif)
