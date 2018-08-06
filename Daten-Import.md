@@ -4,7 +4,7 @@ Diese Funktion kann über den Menüpunkt "Datei/Daten importieren" oder das ents
 
 Das Erscheinungsbild dieses Dialogs ist abhängig von der installierten Betriebssystemversion.
 
-![](https://www.selten.de/tri/img/imp00.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/imp00.gif)
 
 Folgende Dateierweiterungen werden automatisch zugeordnet:
 * .tri 	          Tria-Datei
@@ -22,7 +22,7 @@ Es ist zu empfehlen, die Zieldatei vor dem Datenimport zu sichern, damit auch na
 
 Nach dem Öffnen der Quelldatei wird oberhalb der alphabetisch sortierten Teilnehmerliste der nachfolgende Dialog eingeblendet.
 
-![](https://www.selten.de/tri/img/imp1.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/imp1.gif)
 
 Weil die Daten pro Wettkampf und bei einer Seriendatei auch pro Austragungsort importiert werden, müssen diese im Bereich "Importdaten" auch für die Quelldatei definiert werden.
 
@@ -35,7 +35,7 @@ Wenn vor dem Import noch keine Teilnehmer eingegeben wurden, dann werden die Tei
 Bei einer Einzelveranstaltung werden alle Teilnehmer aus der Quelldatei, die in der Zieldatei nicht mit gleichem Namen, Vornamen und Mannschaftsnamen vorhanden sind, automatisch als zusätzliche Teilnehmer in die Zieldatei übernommen. Wenn eine Übereinstimmung gefunden wird, so wird der Import-Dialog mit Daten des Import-Teilnehmers erweitertet und der gleichnamige Teilnehmer aus der Zieldatei in der Teilnehmerliste markiert.
 Um die Kontrolle zu erleichtern, werden unterschiedliche Daten optisch hervorgehoben. In diesem Beispiel sind also die Jahrgänge von Import- und Ziel-Teilnehmer unterschiedlich.
 
-![](https://www.selten.de/tri/img/imp2.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/imp2.gif)
 
 Es bleibt jetzt dem Anwender überlassen, zu entscheiden, ob Import- und Ziel-Teilnehmer identische oder unterschiedliche Personen sind. Sind sie identisch, dann wird der voreingestellte Importmodus "Gewählten Teilnehmer ersetzen" gewählt. Dabei werden die Daten des Import-Teilnehmers übernommen. Diese können aber durch Editieren der Datenfelder im Importdialog vorher modifiziert werden. Wenn in diesem Beispiel der Jahrgang des Ziel-Teilnehmers als richtig angenommen wird, muss das Jahrgangs-Feld in diesem Dialog also entsprechend angepasst werden.
 
@@ -53,7 +53,7 @@ Es werden hier die Daten von der Datei "Cup-Beispiel-1.tri" in die Datei "Cup-Be
 
 Das Bild zeigt die Übernahme dieser Ergebnisse für Teilnehmer des Wettkampfes "Schüler A".
 
-![](https://www.selten.de/tri/img/imp3.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/imp3.gif)
 
 In dieser Momentaufnahme wurden die Daten für den Teilnehmer "Tomas Mahle" bereits importiert (zu erkennen am Inhalt der Spalten Snr, Startzeit und Status in der Teilnehmerliste). In der Statuszeile wird angezeigt, dass bereits 37 Teilnehmer importiert wurden. Am Laufbalken in der Statusleiste ist zudem zu erkennen, dass diese Zahl etwa der Hälfte der Import-Teilnehmer entspricht.
 
@@ -75,7 +75,7 @@ Die Excel-Tabelle muss mindestens die beiden Pflichtfelder mit Name und Vorname 
 
 Die Feldnamen können in der Excel-Datei beliebig definiert und die Spalten in beliebiger Reihenfolge angeordnet werden. Die Excel-Datenfelder können den Teilnehmerdaten in dem unten gezeigten Dialog flexibel zugeordnet werden.
 
-![](https://www.selten.de/tri/img/imp10.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/imp10.gif)
 
 In der linken Tabelle **"Zuordnung der Datenfelder"** sind an der linken Seite alle Teilnehmerdatenfelder aufgelistet, die für den gewählten Wettkampf importiert werden können und rechts die in der ersten Excel-Tabellenzeile aufgeführten Feldnamen. Zu jedem der Tria-Datenfelder muss auf der rechten Tabellenseite den passenden Feldnamen aus einer Drop-Down Liste mit allen in der Excel-Datei vorhandenen Feldnamen ausgewählt werden. Für die optionalen Datenfelder kann auch kein Feldname zugeordnet werden, wenn keine Daten importiert werden sollen.
 
@@ -154,4 +154,4 @@ Zusätzlich kann ein Texterkennungszeichen definiert werden. Von dem Texterkennu
 
 Im Übrigen entspricht dieser Dialog dem vorher für den Excel-Import Beschriebenen. Die Auswirkungen Ihrer Einstellungen können Sie in der Importvorschau überprüfen.
 
-![](https://www.selten.de/tri/img/imp20.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/imp20.gif)
