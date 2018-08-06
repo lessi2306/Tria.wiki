@@ -1,6 +1,6 @@
 Nach dem Erstellen einer neuen Tria-Datei müssen unter dem Menüpunkt "Einstellungen/Veranstaltung" zuerst Name und Art der Veranstaltung und gegebenenfalls auch die Austragungsorte definiert werden.
 
-![](https://www.selten.de/tri/img/vstort.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/vstort.gif)
 
 ### Name der Veranstaltung
 
