@@ -6,4 +6,4 @@ Starnummern bestehen in Tria grundsätzlich aus maximal 4 Ziffern. Für RFID-Cod
 
 Bei ungültigen Zeileninhalte erscheint eine Fehlermeldung und der Import wird abgebrochen.
 
-![](https://www.selten.de/tri/img/rfid.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/rfid.gif)
