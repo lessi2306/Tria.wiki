@@ -3,7 +3,7 @@ Allgemein
 
 In dem Bild sind die Default-Einstellungen abgebildet. Nach einer Änderung, können diese mit Hilfe der Schaltfläche "Vorgabe" wieder hergestellt werden.
 
-![](https://www.selten.de/tri/img/opt1.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/opt1.gif)
 
 Beim Programmstart kann automatisch überprüft werden, ob eine neuere Programmversion im Internet verfügbar ist. Diese Prüfung wird höchstens einmal am Tag durchgeführt.
 
@@ -19,7 +19,7 @@ Bei der Definition von Startgruppen können überlappende Startnummernbereiche z
 
 In der Default-Einstellung werden alle Zeiten in Sekunden dargestellt. Optional ist auch die Darstellung in Zehntel- oder Hundertstelsekunden möglich. Dabei kann als Trennzeichen entweder ein Komma oder einen Punkt gewählt werden.
 
-![](https://www.selten.de/tri/img/opt2.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/opt2.gif)
 
 Zu berücksichtigen ist hierbei, dass die maximal darstellbaren Zeiten in Zehntel und Hundertstel auf Grund der vorhandenen Spaltenbreiten in Ergebnislisten mit mehr als einem Abschnitt eingeschränkt sind. Dies sollte im Einzelfall geprüft werden. Dazu sollte die Liste in eine PDF-Datei oder auf dem Drucker ausgegeben werden, weil die Vorschau-Funktion kein exaktes Abbild liefert.
 In allen übrigen Listenarten und in Ergebnislisten mit nur einem Wettkampfabschnitt werden alle Zeiten (bis 2-stelliger Stundenzahl) auch in Hundertstelsekunden vollständig dargestellt.
@@ -29,7 +29,7 @@ In allen übrigen Listenarten und in Ergebnislisten mit nur einem Wettkampfabsch
 Zur Datensicherung kann die aktuelle Datei bei Änderung automatisch nach einem hier festgelegten Zeitabstand gespeichert werden. Das Intervall kann von 1 bis 99 Minuten eingestellt werden.
 Im vorgegebenen Zustand ist diese Option nicht aktiviert.
 
-![](https://www.selten.de/tri/img/opt3.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/opt3.gif)
 
 Als zusätzliche Sicherung kann bei jedem Speichervorgang automatisch eine Sicherungskopie mit der Datei-Erweiterung .~tri erstellt werden. Im vorgegebenen Zustand ist diese Option aktiviert.
 
@@ -49,10 +49,10 @@ Bei manchen Transpondersystemen kann es vorkommen, dass Teilnehmer in kurzen Zei
 
 Das Zeitfenster kann dabei flexibel definiert werden. Im vorgegebenen Zustand ist die Filterung ausgeschaltet.
 
-![](https://www.selten.de/tri/img/opt4.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/opt4.gif)
 
 ## Berechnen
 
 In der Regel werden die jeweils betroffenen Platzierungen nach jeder Änderung sofort neu berechnet (Default-Einstellung).
 
-![](https://www.selten.de/tri/img/opt5.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/opt5.gif)
