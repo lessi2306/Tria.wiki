@@ -6,7 +6,7 @@ Allgemein
 
 Auf der Registerkarte "Allgemein" werden für jede Startgruppe neben dem optionalen Namen ein Wettkampf und ein Startnummernbereich definiert.
 
-![](https://www.selten.de/tri/img/sgrp1.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/sgrp1.gif)
 
 Pro Wettkampf muss mindestens eine Startgruppe definiert werden.
 
@@ -19,7 +19,7 @@ Zur Information wird im Bereich "Anzahl Starter" die Anzahl der in der aktuellen
 
 Für jeden der acht möglichen Wettkampfabschnitten können verschiedene Startmodi und Startzeiten definiert werden. Bei einem normalen Triathlon wird der erste Abschnitt als Massenstart durchgeführt und werden die nächsten Abschnitte ohne Unterbrechung gestartet.
 
-![](https://www.selten.de/tri/img/sgrp2.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/sgrp2.gif)
 
 Beim Massenstart starten alle dieser Startgruppe zugeordneten Teilnehmer gleichzeitig zu der unten festgelegten Startzeit. Als Startzeit kann jede gültige Uhrzeit von 00:00:00[,00] bis 23:59:59[,99] eingetragen werden, entsprechend dem eingestellten Zeitformat in Sekunden, Zehntel- oder Hundertstelsekunden (siehe Optionen).
 
