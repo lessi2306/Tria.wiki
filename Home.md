@@ -8,7 +8,7 @@ Der nachfolgende Screenshot zeigt das allgemeine Erscheinungsbild von Tria. In d
 Über diverse Auswahlfelder in der unter Menü- und Symbolleiste angeordneten Ansichtsleiste kann bestimmt werden, welche Daten und in welcher Form in der Tabelle angezeigt werden. Das obige Beispiel zeigt eine Ergebnisliste für Teilnehmer.
 Die Zeiten können optional sowohl in Sekunden als auch in Zehntel- oder Hundertstelsekunden dargestellt werden.
 
-![](https://www.selten.de/tri/img/trishot.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/trishot.gif)
 
 Es können mehrere Wettkämpfe definiert werden, die unabhängig von einander ausgewertet werden. Diese Auswertung kann sowohl über eine einzelne Veranstaltung als auch über eine Serie von bis zu 20 Veranstaltungen durchgeführt werden.
 Die Daten aller Veranstaltungen einer Serie werden dabei in einer Datei gemeinsam verwaltet.
