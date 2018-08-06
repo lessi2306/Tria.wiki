@@ -1,6 +1,6 @@
 Die gewerteten Altersklassen können individuell pro Wettkampf definiert werden. Bei Serienveranstaltungen gelten diese Klassen für alle Austragungsorte.
 
-![](https://www.selten.de/tri/img/klassen.gif)
+![](https://github.com/lessi2306/Tria/blob/master/wiki-img/klassen.gif)
 
 Unter dem Wettkampf-Auswahlfeld sind Registerkarten angeordnet, die für die verschiedenen Wertungen eine unabhängige Definition der Wertungsklassen erlauben. Die möglichen Klassen sind abhängig von der im Wettkampf-Dialog eingestellten Wertungsart.
 
